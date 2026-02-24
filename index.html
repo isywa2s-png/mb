@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Para Você ❤️</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Georgia", serif;
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      background: url("https://thumbs.dreamstime.com/b/fundo-antigo-da-letra-de-amor-888943.jpg")
+        center / cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* ENVELOPE (DOBRO DO TAMANHO) */
+    .envelope {
+      position: relative;
+      width: 840px;
+      height: 520px;
+      background: #e6d3a3;
+      border-radius: 10px;
+      box-shadow: 0 35px 80px rgba(0,0,0,.4);
+      overflow: hidden;
+      animation: fadeIn 1.5s ease;
+    }
+
+    /* ABA DO ENVELOPE */
+    .flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #d8bf8c;
+      clip-path: polygon(0 0, 100% 0, 50% 55%);
+      transform-origin: top;
+      animation: openFlap 2s ease forwards;
+      animation-delay: 1s;
+      z-index: 3;
+    }
+
+    /* CARTA */
+    .letter {
+      position: absolute;
+      bottom: -100%;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #fffaf0;
+      padding: 50px 60px;
+      overflow-y: auto;
+      animation: slideUp 2.5s ease forwards;
+      animation-delay: 2.5s;
+      z-index: 2;
+    }
+
+    .letter h1 {
+      text-align: center;
+      color: #7b2cbf;
+      margin-bottom: 30px;
+      font-size: 32px;
+    }
+
+    .letter p {
+      color: #3a2c1a;
+      font-size: 18px;
+      line-height: 1.8;
+      text-align: justify;
+      margin-bottom: 18px;
+    }
+
+    .heart {
+      text-align: center;
+      font-size: 30px;
+      margin-top: 30px;
+      color: #7b2cbf;
+    }
+
+    /* ANIMAÇÕES */
+    @keyframes openFlap {
+      to {
+        transform: rotateX(180deg);
+        opacity: 0;
+      }
+    }
+
+    @keyframes slideUp {
+      to {
+        bottom: 0;
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    /* RESPONSIVO (CELULAR) */
+    @media (max-width: 900px) {
+      .envelope {
+        width: 95%;
+        height: 90%;
+      }
+
+      .letter {
+        padding: 30px;
+      }
+
+      .letter p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="envelope">
+    <div class="flap"></div>
+
+    <div class="letter">
+      <h1>Para você, meu amor 💌</h1>
+
+      <p>
+        Sim, outro site para você. Você merece vários, uma página apenas para você
+        ler essas coisas. Estou completamente apaixonado por você e só fico
+        imaginando como será meu futuro ao seu lado.
+      </p>
+
+      <p>
+        Eu penso em você toda hora, e conto cada milésimo para te ver, ver seu
+        sorriso e seu olhar. Nunca senti isso antes, acho que é porque não era
+        com a pessoa certa… mas agora é.
+      </p>
+
+      <p>
+        Você é o amor da minha vida. Com você eu me sinto bem, feliz e completo.
+        Nos seus abraços eu me sinto seguro, em paz, como se tudo estivesse
+        exatamente onde deveria estar.
+      </p>
+
+      <p>
+        É com você que eu escolho passar <strong>TODOS</strong> os dias da minha
+        vida. Construir sonhos, dividir risadas, enfrentar desafios e comemorar
+        cada pequena vitória, sempre ao seu lado.
+      </p>
+
+      <p>
+        Se eu pudesse, te entregaria o mundo inteiro, mas por enquanto te entrego
+        isso: meu amor sincero, meu cuidado diário e a certeza de que você é,
+        e sempre será, a melhor escolha da minha vida.
+      </p>
+
+      <div class="heart">
+        Eu te amo infinitamente ❤️
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
